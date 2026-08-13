@@ -40,7 +40,7 @@ async def test_llm(payload: TextRequest):
         prompt = f"قم بتلخيص النص التالي واستخراج المشاعر العامة منه:\n{payload.text}"
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash", contents=prompt
+            model="gemini-2.0-flash", contents=prompt
         )
 
         return {"input": payload.text, "llm_output": response.text}
